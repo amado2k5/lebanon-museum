@@ -405,3 +405,9 @@
 | 155 | Zajal poetry gatherings in Mount Lebanon | Zajal (Wikipedia) - CC BY-SA text from en.wikipedia.org | https://en.wikipedia.org/wiki/Zajal | CC BY-SA (Wikipedia text, en.wikipedia.org) | Zajal is traditional oral strophic poetry in colloquial dialect, most alive in the Levant especially Lebanon; semi-improvised, semi-sung debates between zajjalin with percussion and chorus; Lebanese zajjaali named; dedicated Lebanese zajal section | Zajal as a living Lebanese poetry tradition, incl. Mount Lebanon gatherings | 2026-12-29T22:43:02Z | sources/gap-155-zajal-lebanon-wikipedia.md |
 
 | 156 | Dabke at Bekaa weddings | Dabke (Wikipedia) - CC BY-SA text from en.wikipedia.org | https://en.wikipedia.org/wiki/Dabke | CC BY-SA (Wikipedia text, en.wikipedia.org) | Dabke is a Levantine folk dance particularly popular among Lebanese, widely performed at weddings and other joyous occasions; line/circle dance with regional variations | Dabke as a Lebanese wedding dance, applicable to Bekaa wedding celebrations | 2026-12-29T22:43:02Z | sources/gap-156-dabke-lebanon-wikipedia.md |
+
+## Gap-fill subjects 157-159
+
+| 157 | Food preparation in Neolithic coastal settlements | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org, duckduckgo | | | | | 2026-12-29T23:00:22Z | |
+| 158 | Bread ovens in ancient Lebanese towns | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org, duckduckgo | | | | | 2026-12-29T23:00:22Z | |
+| 159 | Water distribution in Ottoman Sidon | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org, duckduckgo | | | | | 2026-12-29T23:00:22Z | |
