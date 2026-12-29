@@ -1,5 +1,4 @@
-# Groundwork status
-
-- current count: 83 (lines in groundwork/manifests/harvest_manifest-gap-fill.jsonl)
+# Groundwork Sync Status
+- manifest line count 86
 - total subjects: 180
-- last updated: Tue Dec 29 13:16:27 UTC 2026
+- synced at: Tue Dec 29 13:58:59 UTC 2026
