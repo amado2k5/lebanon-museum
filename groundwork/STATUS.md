@@ -1,5 +1,5 @@
 # Groundwork status
 
-- current count: 78 (lines in groundwork/manifests/harvest_manifest-gap-fill.jsonl)
+- current count: 80 (lines in groundwork/manifests/harvest_manifest-gap-fill.jsonl)
 - total subjects: 180
-- last updated: Tue Dec 29 12:30:25 UTC 2026
+- last updated: Tue Dec 29 13:02:58 UTC 2026
