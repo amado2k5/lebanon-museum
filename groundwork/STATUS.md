@@ -1,5 +1,4 @@
 # Groundwork Sync Status
-
-- manifest line count: 78
+- manifest line count: 86
 - total subjects: 180
-- synced at: Tue Dec 29 11:43:14 UTC 2026
+- synced at: Tue Dec 29 13:58:59 UTC 2026
