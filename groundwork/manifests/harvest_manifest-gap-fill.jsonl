@@ -122,3 +122,33 @@
 {"id":"gap-125","subject":"Religious learning in Baalbek","source_url":"https://archive.org/details/historybaalbek00alou","local_path":"sources/alouf-1905-history-of-baalbek.md","licence":"Public domain (1905, pre-1930)","sha256":"1da3d02801508228ba3eca1a244e4b9bd24b7661ee0171fde861d994fe2873ef","size":1199,"fetched_at":"2026-12-29T19:43:06Z"}
 {"id":"gap-127","subject":"Pilgrimage traditions at Nabi Ayla in the Bekaa","source_url":"https://en.wikipedia.org/wiki/Nabi_Ayla","local_path":"sources/gap-127-nabi-ayla-bekaa-wikipedia.md","licence":"CC BY-SA (Wikipedia text, en.wikipedia.org)","sha256":"c8d67751042aee950e9e9d32dea72bedec4976db5e0308bf18ff18f48b3779af","size":633,"fetched_at":"2026-12-29T20:04:26Z"}
 {"id": "gap-129", "subject": "Overland pilgrimage connections through Damascus", "source_url": "https://ar.wikipedia.org/wiki/%D8%B7%D8%B1%D9%8A%D9%82_%D8%A7%D9%84%D8%AD%D8%AC_%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%8A", "local_path": "sources/gap-129-overland-pilgrimage-damascus-wikipedia-ar.md", "licence": "CC BY-SA (Wikipedia text, ar.wikipedia.org)", "sha256": "82cf5563dea7e8ba491f92155951b8837be77f40f1eaf93719faf421530abdba", "size": 11041, "fetched_at": "2026-12-29T20:10:34Z"}
+{
+  "id": "gap-130",
+  "subject": "Ramadan night traditions of Tripoli",
+  "source_url": "https://en.wikipedia.org/wiki/Ramadan",
+  "local_path": "sources/gap-130-ramadan-night-traditions-tripoli-wikipedia.md",
+  "licence": "CC BY-SA",
+  "sha256": "cbe71a1de8505e54f327a3b85e3b53541ee5e2b7a819dc78ca99516efd6d0e43",
+  "size": 20900,
+  "fetched_at": "2026-12-29T20:24:00Z"
+}
+{
+  "id": "gap-131",
+  "subject": "Eid food sharing in Akkar",
+  "source_url": "https://en.wikipedia.org/wiki/Lebanon",
+  "local_path": "sources/gap-131-eid-food-sharing-akkar-wikipedia.md",
+  "licence": "CC BY-SA",
+  "sha256": "0335cf1c451877550b3a9f2dbfede77e30b84da04bd7a2bbb5e0c589416c957e",
+  "size": 87997,
+  "fetched_at": "2026-12-29T20:24:00Z"
+}
+{
+  "id": "gap-132",
+  "subject": "Ashura observances in Nabatieh",
+  "source_url": "https://en.wikipedia.org/wiki/Ashura",
+  "local_path": "sources/gap-132-ashura-observances-nabatieh-wikipedia.md",
+  "licence": "CC BY-SA",
+  "sha256": "26c79ade8b4d5d7ba238dc1d8cf95118f9abb64701a91586b4a3b03a172731ff",
+  "size": 12886,
+  "fetched_at": "2026-12-29T20:24:00Z"
+}
