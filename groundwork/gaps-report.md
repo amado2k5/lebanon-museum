@@ -433,3 +433,9 @@
 | 166 | Beirut Tramway | Beirut Tramway (Wikipedia) | https://en.wikipedia.org/wiki/Beirut_Tramway | CC BY-SA (Wikipedia text, en.wikipedia.org) | 2026-12-30T01:29:11Z | sources/gap-166-beirut-tramway-wikipedia.md |
 | 167 | Cinema of Lebanon | Cinema of Lebanon (Wikipedia) | https://en.wikipedia.org/wiki/Cinema_of_Lebanon | CC BY-SA (Wikipedia text, en.wikipedia.org) | 2026-12-30T01:29:11Z | sources/gap-167-cinema-of-lebanon-wikipedia.md |
 | 168 | Green Line Lebanon | Green Line Lebanon (Wikipedia) | https://en.wikipedia.org/wiki/Green_Line_(Lebanon) | CC BY-SA (Wikipedia text, en.wikipedia.org) | 2026-12-30T01:29:11Z | sources/gap-168-green-line-lebanon-wikipedia.md |
+
+## Gap-fill subjects 169-171
+
+| 169 | Water and electricity in Palestinian refugee camps | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org | | | | | 2026-12-30T02:56:33Z | |
+| 170 | Neighbourhood kitchens after the Beirut port explosion | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org | | | | | 2026-12-30T02:56:33Z | |
+| 171 | Women named in ancient Sidonian inscriptions | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org, ar.wikipedia.org | | | | | 2026-12-30T02:56:33Z | |
