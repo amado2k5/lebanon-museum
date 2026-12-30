@@ -427,3 +427,9 @@
 | 164 | Manoushe bakeries and neighbourhood life | Manakish (Wikipedia) - CC BY-SA text from en.wikipedia.org | https://en.wikipedia.org/wiki/Manakish | CC BY-SA (Wikipedia text, en.wikipedia.org) | Manakish / man'ousheh: Levantine topped flatbread (za'atar, cheese, meat) traditionally baked in communal ovens or on saj/taboon; inscribed in 2023 on the UNESCO Intangible Cultural Heritage Lists as an emblematic Lebanese culinary practice; historian links the term to Beirut | Manoushe bakery culture and neighbourhood life in Lebanon | 2026-12-30T00:42:30Z | sources/gap-164-manakish-wikipedia.md |
 
 | 165 | Fishing households of Batroun | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org, ar.wikipedia.org | | | | | 2026-12-30T00:42:30Z | |
+
+## Gap-fill subjects 166-168 (found)
+
+| 166 | Beirut Tramway | Beirut Tramway (Wikipedia) | https://en.wikipedia.org/wiki/Beirut_Tramway | CC BY-SA (Wikipedia text, en.wikipedia.org) | 2026-12-30T01:29:11Z | sources/gap-166-beirut-tramway-wikipedia.md |
+| 167 | Cinema of Lebanon | Cinema of Lebanon (Wikipedia) | https://en.wikipedia.org/wiki/Cinema_of_Lebanon | CC BY-SA (Wikipedia text, en.wikipedia.org) | 2026-12-30T01:29:11Z | sources/gap-167-cinema-of-lebanon-wikipedia.md |
+| 168 | Green Line Lebanon | Green Line Lebanon (Wikipedia) | https://en.wikipedia.org/wiki/Green_Line_(Lebanon) | CC BY-SA (Wikipedia text, en.wikipedia.org) | 2026-12-30T01:29:11Z | sources/gap-168-green-line-lebanon-wikipedia.md |
