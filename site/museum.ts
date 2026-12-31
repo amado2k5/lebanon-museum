@@ -1,3 +1,4 @@
+import {hasPage} from '#engine/site/lib/floor.ts'
 import {agesOfPlace} from '#engine/site/kit/parts.ts'
 import {peopleToStartWith} from '#engine/site/lib/guides.ts'
 import {guides} from '#engine/site/lib/guides.ts'
@@ -139,11 +140,14 @@ export default {
   const passages:Ctx["store"]["texts"]=[]
   const layout=localShell(ctx,passages)
   const points = [{"id": "place/tripoli", "lat": 34.4373616, "lon": 35.8348551, "label": "Tripoli", "url": "/place/tripoli/", "x": 62.5275, "y": 27.0}, {"id": "place/beirut", "lat": 33.8959203, "lon": 35.47843, "label": "Beirut", "url": "/place/beirut/", "x": 37.4725, "y": 73.0}]
+  // The map and the corridor link to these cities even in a sample build.
+  const places=ctx.records('place')
   for (const point of points) {
-    const record=ctx.records('place').find(r=>r.id===point.id)
-    if(!record||record.url!==point.url)throw Error('City record missing')
+    const record=ctx.store.byId.get(point.id)
+    if(!record||record.cls!=='place'||record.url!==point.url||!hasPage(ctx.store,record))throw Error('City record missing')
+    if(ctx.partial&&!places.some(r=>r.id===point.id))places.push(record)
   }
-  const governors=ctx.records('place').filter(r=>r.kind==='governorate').sort((a,b)=>a.label.localeCompare(b.label,'en'))
+  const governors=places.filter(r=>r.kind==='governorate').sort((a,b)=>a.label.localeCompare(b.label,'en'))
   const unitList=h`<h2>Governorates</h2><p>These nine entries use the 2017 boundary layer. The administrative groupings are under review.</p>
    <ul>${governors.map(r=>h`<li><a href="${r.url}">${r.label}</a></li>`)}</ul>`
   const map=h`<section class="city-map">
@@ -162,7 +166,7 @@ export default {
   helpPages(ctx,layout)
   const pieces=ctx.records('object')
   const stories=["state", "topic"].flatMap(cls=>ctx.records(cls))
-  const list=[...ctx.records('period'),...ctx.records('person'),...ctx.records('story'),...pieces,...ctx.records('work'),...stories,...ctx.records('source'),...ctx.records('holder'),...ctx.records('event'),...ctx.records('group'),...ctx.records('monument'),...ctx.records('place')]
+  const list=[...ctx.records('period'),...ctx.records('person'),...ctx.records('story'),...pieces,...ctx.records('work'),...stories,...ctx.records('source'),...ctx.records('holder'),...ctx.records('event'),...ctx.records('group'),...ctx.records('monument'),...places]
   const rooms=ctx.records('group').slice().sort((a,b)=>a.label.localeCompare(b.label,'en'))
   const doors=h`<nav class="community-doors" aria-label="Community rooms">${rooms.map(r=>h`<a href="${r.url}">${r.label}</a>`)}</nav>`
   const namesOnRegister=['Alawite','Armenian Catholic','Armenian Orthodox','Assyrian','Chaldean','Coptic','Druze','Evangelical Protestant','Greek Catholic','Greek Orthodox','Ismaili','Jewish','Maronite','Roman Catholic','Shia','Sunni','Syriac Catholic','Syriac Orthodox']
