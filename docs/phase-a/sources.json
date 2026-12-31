@@ -1,0 +1,38 @@
+[
+  {
+    "id": "source/lb-byblos",
+    "label": "Byblos · UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org/en/list/295/",
+    "loc": "Outstanding Universal Value · brief synthesis"
+  },
+  {
+    "id": "source/lb-communities",
+    "label": "Lebanon · 2023 Report on International Religious Freedom",
+    "url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/lebanon/",
+    "loc": "Section II · Legal framework and registration practices"
+  },
+  {
+    "id": "source/lb-food",
+    "label": "Food and Nutrition · 1914–1918 Online",
+    "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959321/pdf/1914-1918-Online-food_and_nutrition-2021-06-22.pdf",
+    "loc": "Mount Lebanon · paragraphs on blockades and the 1915–1918 famine"
+  },
+  {
+    "id": "source/lb-nahr",
+    "label": "Nahr el-Kalb · Factum Foundation",
+    "url": "https://factumfoundation.org/our-projects/digitisation/nahr-el-kalb-cuneiform-inscriptions-lebanon/",
+    "loc": "Neo-Babylonian inscription no. 1 · location and fragments"
+  },
+  {
+    "id": "source/lb-press",
+    "label": "Arabic Book-Printing in the East Before 1700",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110786996-002/pdf?licenseType=open-access",
+    "loc": "§2.3 · Qozhaya Psalter and Garshuni type"
+  },
+  {
+    "id": "source/lb-survivors",
+    "label": "Youssef Mouawad · Les rescapés de la famine",
+    "url": "https://journals.usj.edu.lb/travauxetjours/en/article/view/358",
+    "loc": "Travaux et Jours 96 (2020), pp. 45–65 · abstract"
+  }
+]
