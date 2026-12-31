@@ -450,7 +450,7 @@
 
 | 175 | Rural midwives in Akkar | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org, fr.wikipedia.org | | | | | 2026-12-30T03:33:03Z | |
 | 176 | Women farmers of the Bekaa | Not found | hosts checked: lebanon-museum-raw (manifests/index/articles/sources-raw), en.wikipedia.org | | | | | 2026-12-30T03:33:03Z | |
-| 177 | Women tobacco growers in southern Lebanon | Tobacco (Wikipedia) - CC BY-SA text from en.wikipedia.org | https://en.wikipedia.org/wiki/Tobacco | CC BY-SA (Wikipedia text, en.wikipedia.org) | Tobacco in Lebanon: cultivated since the 17th century, grown by all religious sects; in the southern parts it is a key income source called the "crop of resistance" but also the "bitter crop" because farming is oftentimes done by women and children without professional equipment; per Munira Khayyat, southern Lebanon tobacco production is overseen by Hezbollah and, to a minor degree, AMAL | Women and children carry out much of the hard tobacco farming in southern Lebanon | 2026-12-30T03:33:03Z | sources/gap-177-tobacco-lebanon-wikipedia.md |
+| 177 | Women tobacco growers in southern Lebanon | Tobacco (Wikipedia) - CC BY-SA text from en.wikipedia.org | https://en.wikipedia.org/wiki/Tobacco | CC BY-SA (Wikipedia text, en.wikipedia.org) | The source describes tobacco farming in southern Lebanon. Evidence specific to women growers requires further review. | Women and children carry out much of the hard tobacco farming in southern Lebanon | 2026-12-30T03:33:03Z | sources/gap-177-tobacco-lebanon-wikipedia.md |
 
 ## Gap-fill subjects 178-180
 
