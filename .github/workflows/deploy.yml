@@ -32,13 +32,13 @@ jobs:
             echo 'Missing museum.json or nonempty records. Build and deploy are blocked.' >> "$GITHUB_STEP_SUMMARY"
             exit 1
           fi
-          jq -e '.country.slug == "lebanon" and .engine.ref == "v0.1.8" and .engine.sha == "add8358468b90c8e2ef9468c1e9e2886413ed806"' museum.json >/dev/null
+          jq -e '.country.slug == "lebanon" and .engine.ref == "v0.1.10" and .engine.sha == "dc62505e8a6ce16b004f26bfe259803bf6156497"' museum.json >/dev/null
           test -f site/museum.ts
           echo 'ready=true' >> "$GITHUB_OUTPUT"
   deploy:
     needs: inputs
     if: ${{ needs.inputs.outputs.ready == 'true' && github.ref == 'refs/heads/main' }}
-    uses: amado2k5/museum-engine/.github/workflows/deploy.yml@v0.1.8
+    uses: amado2k5/museum-engine/.github/workflows/deploy.yml@v0.1.10
     with:
       country: lebanon
       plan_only: ${{ inputs.plan_only }}

@@ -1,0 +1,173 @@
+{
+  "about": "Source pages named in the local study",
+  "sources": [
+    {
+      "id": "source/hot-lebanon",
+      "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/LBN/populated_places/hotosm_lbn_populated_places_osm_geojson.zip",
+      "kind": "reference",
+      "lic": "odbl"
+    },
+    {
+      "id": "source/lb-heritage-lb-c-arrow",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010154217",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-heritage-lb-c-esh",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010120357",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-heritage-lb-c-yeh",
+      "url": "https://collections.louvre.fr/ark:/53355/cl010120347",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-lb-frus-1924",
+      "url": "https://history.state.gov//historicaldocuments/frus1924v01/d674",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-lb-ox-spears",
+      "url": "https://www.sant.ox.ac.uk/wp-content/uploads/2023/12/gb165-0269-spears-collection.pdf",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-leadership-55",
+      "url": "https://www.mdpi.com/2077-1444/16/5/589",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-pg-79845",
+      "url": "https://www.gutenberg.org/ebooks/79845",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/met-322523",
+      "url": "https://www.metmuseum.org/art/collection/search/322523",
+      "kind": "reference",
+      "lic": "cc0"
+    },
+    {
+      "id": "source/met-322525",
+      "url": "https://www.metmuseum.org/art/collection/search/322525",
+      "kind": "reference",
+      "lic": "cc0"
+    },
+    {
+      "id": "source/met-322528",
+      "url": "https://www.metmuseum.org/art/collection/search/322528",
+      "kind": "reference",
+      "lic": "cc0"
+    },
+    {
+      "id": "source/met-449679",
+      "url": "https://www.metmuseum.org/art/collection/search/449679",
+      "kind": "reference",
+      "lic": "cc0"
+    },
+    {
+      "id": "source/lb-hill-oxford",
+      "kind": "reference",
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A9f6e0ac9-04c9-4f50-b4da-8a933b0c069f/files/m4d306a29e51ee14b5b4d72bd60e2d5fa",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-hill-cambridge",
+      "kind": "reference",
+      "url": "https://assets.cambridge.org/97811084/91662/excerpt/9781108491662_excerpt.pdf#page=1",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/wikidata",
+      "kind": "reference",
+      "url": "https://www.wikidata.org/",
+      "lic": "cc0"
+    },
+    {
+      "id": "source/lb-frus-1943",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://history.state.gov/historicaldocuments/frus1943v04/d1097"
+    },
+    {
+      "id": "source/lb-byblos",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://whc.unesco.org/en/list/295/"
+    },
+    {
+      "id": "source/lb-nahr",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://factumfoundation.org/our-projects/digitisation/nahr-el-kalb-cuneiform-inscriptions-lebanon/"
+    },
+    {
+      "id": "source/lb-press",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110786996-002/pdf?licenseType=open-access"
+    },
+    {
+      "id": "source/lb-communities",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/lebanon/"
+    },
+    {
+      "id": "source/lb-food",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959321/pdf/1914-1918-Online-food_and_nutrition-2021-06-22.pdf"
+    },
+    {
+      "id": "source/lb-survivors",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://journals.usj.edu.lb/travauxetjours/en/article/view/358"
+    },
+    {
+      "id": "source/lb-relief-1916",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://history.state.gov/historicaldocuments/frus1916Supp/d1253"
+    },
+    {
+      "id": "source/lb-pitts-famine",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://www.environmentandsociety.org/arcadia/was-capitalism-crisis-mount-lebanons-world-war-i-famine"
+    },
+    {
+      "id": "source/lb-us-relations",
+      "kind": "reference",
+      "lic": "read-only",
+      "url": "https://history.state.gov/countries/lebanon/history"
+    },
+    {
+      "id": "source/lb-governorates",
+      "url": "https://www.investinlebanon.gov.lb/ar/lebanon_at_a_glance/invest_in_regions",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-law-50",
+      "url": "https://legiliban.ul.edu.lb/LawView.aspx?LawID=285820&opt=view",
+      "kind": "reference",
+      "lic": "read-only"
+    },
+    {
+      "id": "source/lb-adm1",
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LBN/ADM1/geoBoundaries-LBN-ADM1.geojson",
+      "kind": "reference",
+      "lic": "pd"
+    }
+  ]
+}

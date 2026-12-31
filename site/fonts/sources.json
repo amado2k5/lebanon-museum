@@ -1,0 +1,203 @@
+{
+  "faces": [
+    {
+      "family": "Piazzolla",
+      "file": "piazzolla/piazzolla-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "piazzolla/LICENSE",
+      "subsets": [],
+      "sha256": "a83627976a65ef525d3148789ef79df7ed47ddbe77382e558e806577a5b86fc2"
+    },
+    {
+      "family": "Piazzolla",
+      "file": "piazzolla/piazzolla-greek-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "piazzolla/LICENSE",
+      "subsets": [
+        "grek"
+      ],
+      "sha256": "52b29fe79048c9f9b61d6ad5bb7be4843b932e13e67723f895c5fbb4a15dad93"
+    },
+    {
+      "family": "Piazzolla",
+      "file": "piazzolla/piazzolla-greek-ext-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "piazzolla/LICENSE",
+      "subsets": [],
+      "sha256": "bcf0a12a824ccce883b7c2b9aab5e7bfe5ed8a9366192c38177fe8bcd25bcaba"
+    },
+    {
+      "family": "Piazzolla",
+      "file": "piazzolla/piazzolla-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "piazzolla/LICENSE",
+      "subsets": [],
+      "sha256": "722b0d165128788b8a347c317f4760442af5db3c6c563332052f1debd1a6507e"
+    },
+    {
+      "family": "Piazzolla",
+      "file": "piazzolla/piazzolla-latin-ext-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "piazzolla/LICENSE",
+      "subsets": [],
+      "sha256": "575a0a83261289bc0de4182ca30f8f5582fbf547b726a38b8533e9a95d7b0dfe"
+    },
+    {
+      "family": "Piazzolla",
+      "file": "piazzolla/piazzolla-vietnamese-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "piazzolla/LICENSE",
+      "subsets": [],
+      "sha256": "8319b31bb345e8ea2470903927aa2518146ce0868ef50cc5503f06017c054eb5"
+    },
+    {
+      "family": "Nunito Sans",
+      "file": "nunito-sans/nunito-sans-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "nunito-sans/LICENSE",
+      "subsets": [],
+      "sha256": "40339634c8763c7e9612f38daebf56d2aacfdfd379db1168e3900062bd58b949"
+    },
+    {
+      "family": "Nunito Sans",
+      "file": "nunito-sans/nunito-sans-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "nunito-sans/LICENSE",
+      "subsets": [],
+      "sha256": "0faad657990db8c6c510d937455450da0897c323a286524a12309a837ccd3114"
+    },
+    {
+      "family": "Nunito Sans",
+      "file": "nunito-sans/nunito-sans-latin-ext-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "nunito-sans/LICENSE",
+      "subsets": [],
+      "sha256": "ec69bf08a760328dd8b612f49b1ef5f29182387fc67239c66f4ccf797db181e9"
+    },
+    {
+      "family": "Nunito Sans",
+      "file": "nunito-sans/nunito-sans-vietnamese-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "nunito-sans/LICENSE",
+      "subsets": [],
+      "sha256": "4f4db347b6148d9f455e99f515bac6ffc4a16dab2f49ca1852478d2d5ac35d5c"
+    },
+    {
+      "family": "Beiruti",
+      "file": "beiruti/beiruti-arabic-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "beiruti/LICENSE",
+      "subsets": [
+        "arab"
+      ],
+      "sha256": "11cbcc0eb292e19ce34638892331cbe581ba42611d62fe0582bab2804e69f66b"
+    },
+    {
+      "family": "Beiruti",
+      "file": "beiruti/beiruti-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "beiruti/LICENSE",
+      "subsets": [],
+      "sha256": "50a14f49cb50e16152a7a27b29b25fb515dc6638fd06dd47eaa58f35b394634d"
+    },
+    {
+      "family": "Beiruti",
+      "file": "beiruti/beiruti-latin-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "beiruti/LICENSE",
+      "subsets": [],
+      "sha256": "4c0b610bc520e9d583a619a7e57a28ffeebb78de257ac99dd257c1be196b61b3"
+    },
+    {
+      "family": "Beiruti",
+      "file": "beiruti/beiruti-latin-ext-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "beiruti/LICENSE",
+      "subsets": [],
+      "sha256": "8685b3be4df126140fd4a9b2985c0e49ba5aaae15b02b86018558db9d19213fe"
+    },
+    {
+      "family": "Beiruti",
+      "file": "beiruti/beiruti-vietnamese-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "beiruti/LICENSE",
+      "subsets": [],
+      "sha256": "a01cbafd93decca2a0e89ea39e98f147c55ed60ee0031f7103a2335695e784e1"
+    },
+    {
+      "family": "Noto Sans Phoenician",
+      "file": "noto-sans-phoenician/noto-sans-phoenician-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "noto-sans-phoenician/LICENSE",
+      "subsets": [],
+      "sha256": "aac535042196acb6d3442d4d0e641a2bd41bc097eb3ce2f1f53559cbf631bd7a"
+    },
+    {
+      "family": "Noto Sans Phoenician",
+      "file": "noto-sans-phoenician/noto-sans-phoenician-phoenician-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "noto-sans-phoenician/LICENSE",
+      "subsets": [
+        "phnx"
+      ],
+      "sha256": "48a984fece9cc5148d201b3658da1c866efdb5b52803f6d83024d3003ac29bc0"
+    },
+    {
+      "family": "Noto Sans Syriac",
+      "file": "noto-sans-syriac/noto-sans-syriac-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "noto-sans-syriac/LICENSE",
+      "subsets": [],
+      "sha256": "df1137ad1195144f480cc7fa7ed5110e5b03f8c0374a8b5a3bdd387117d08159"
+    },
+    {
+      "family": "Noto Sans Syriac",
+      "file": "noto-sans-syriac/noto-sans-syriac-syriac-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "noto-sans-syriac/LICENSE",
+      "subsets": [
+        "syrc"
+      ],
+      "sha256": "cbe54d60abb227077d56333d85ce923815f5a7563b753297ebbbb847c9108f38"
+    },
+    {
+      "family": "Noto Serif Armenian",
+      "file": "noto-serif-armenian/noto-serif-armenian-armenian-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "noto-serif-armenian/LICENSE",
+      "subsets": [
+        "armn"
+      ],
+      "sha256": "7f40aa9fae87f67692286bcc874f4494e95ac223c04c5407e29ef938b9a91368"
+    },
+    {
+      "family": "Noto Serif Armenian",
+      "file": "noto-serif-armenian/noto-serif-armenian-extra-400-normal.woff2",
+      "weight": "400",
+      "style": "normal",
+      "licence": "noto-serif-armenian/LICENSE",
+      "subsets": [],
+      "sha256": "6be0350c6cb06f59b68fcee91daeca8b28785894e3d1d474beac03bc62cb67e2"
+    }
+  ]
+}

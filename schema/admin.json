@@ -1,0 +1,74 @@
+{
+  "about": "Provisional English labels for the nine geoBoundaries ADM1 units. The unit keys identify the source polygons. Review the boundary edition and the corresponding place records before use.",
+  "unit_key": "unit",
+  "levels": [
+    {
+      "kind": "country",
+      "rank": 5
+    },
+    {
+      "kind": "governorate",
+      "rank": 4
+    },
+    {
+      "kind": "district",
+      "rank": 3
+    }
+  ],
+  "units": [
+    {
+      "unit": "68408151B85296590469481",
+      "kind": "governorate",
+      "name": "Akkar",
+      "record": "place/governorate-akkar"
+    },
+    {
+      "unit": "68408151B19672163648714",
+      "kind": "governorate",
+      "name": "Baalbek-Hermel",
+      "record": "place/governorate-baalbek-hermel"
+    },
+    {
+      "unit": "68408151B13555465262434",
+      "kind": "governorate",
+      "name": "Beirut",
+      "record": "place/governorate-beirut"
+    },
+    {
+      "unit": "68408151B59549752014872",
+      "kind": "governorate",
+      "name": "Beqaa",
+      "record": "place/governorate-beqaa"
+    },
+    {
+      "unit": "68408151B4671352582534",
+      "kind": "governorate",
+      "name": "Keserwan-Jbeil",
+      "record": "place/governorate-keserwan-jbeil"
+    },
+    {
+      "unit": "68408151B78911970066467",
+      "kind": "governorate",
+      "name": "Mount Lebanon",
+      "record": "place/governorate-mount-lebanon"
+    },
+    {
+      "unit": "68408151B46493486830483",
+      "kind": "governorate",
+      "name": "Nabatieh",
+      "record": "place/governorate-nabatieh"
+    },
+    {
+      "unit": "68408151B65529488220063",
+      "kind": "governorate",
+      "name": "North Lebanon",
+      "record": "place/governorate-north-lebanon"
+    },
+    {
+      "unit": "68408151B17317068268844",
+      "kind": "governorate",
+      "name": "South Lebanon",
+      "record": "place/governorate-south-lebanon"
+    }
+  ]
+}

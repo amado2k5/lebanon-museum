@@ -1,0 +1,20 @@
+{
+  "about": "Local hold list for this study only",
+  "sites": [
+    [
+      "diconab.huma-num.fr",
+      "Temporary host closure through 4 January 2027",
+      "2026-12-28"
+    ],
+    [
+      "geodata-eu-central-1-kontur-public.s3.amazonaws.com",
+      "Host rules returned HTTP 403 during the local review",
+      "2026-12-28"
+    ],
+    [
+      "geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com",
+      "Host rules returned HTTP 403 during the local review",
+      "2026-12-28"
+    ]
+  ]
+}

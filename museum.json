@@ -1,0 +1,71 @@
+{
+  "about": "The Open Hall, a history museum of Lebanon in preparation.",
+  "country": {
+    "slug": "lebanon",
+    "name": "Lebanon",
+    "wikidata": "Q822",
+    "iso": "LB"
+  },
+  "engine": {
+    "ref": "v0.1.10",
+    "sha": "dc62505e8a6ce16b004f26bfe259803bf6156497"
+  },
+  "lang": "en",
+  "title": "The Open Hall",
+  "short_title": "Lebanon",
+  "tagline": "Byblos objects and evidence of writing on the coast.",
+  "themes": {
+    "dark": "Ink",
+    "light": "Paper"
+  },
+  "scripts": [
+    {
+      "id": "arab",
+      "lang": "ar"
+    }
+  ],
+  "map": {
+    "frame": [
+      35.10602255569643,
+      33.0499528192388,
+      36.61915096885167,
+      34.69346922758615
+    ],
+    "known": {
+      "north_of": [
+        "place/tripoli",
+        "place/beirut"
+      ],
+      "east_of": [
+        "place/tripoli",
+        "place/beirut"
+      ]
+    }
+  },
+  "floors": {
+    "connections": 2,
+    "same_point": 1,
+    "chapter_words": 10,
+    "chapter_citations": 1,
+    "chapter_pages": 3,
+    "cornerstone_accounts": 0.1,
+    "major_accounts": 0,
+    "stories": 1,
+    "guides": 1,
+    "start_people": 1,
+    "typed_queries": 1,
+    "min_nodes": 40,
+    "min_pages": 183,
+    "max_writes": 754
+  },
+  "budgets": {
+    "scripts": 50000,
+    "fonts": 200000
+  },
+  "opening": {
+    "state": "filling",
+    "since": "2026-12-31",
+    "decided_by": "the founder",
+    "robots": "closed"
+  }
+}

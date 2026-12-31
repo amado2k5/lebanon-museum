@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "reviewed": [
+    {
+      "id": "event/mount-lebanon-famine",
+      "reader": "GPT-6, reader A",
+      "date": "2026-12-31",
+      "saw": "7b8de3f378b38fea9d17cfe011b7d22b5970bb6a1ee55a95dbb7ec07e1c574a2",
+      "answers": {
+        "left_out": "nothing-serious",
+        "labels": "right-and-in-order",
+        "own_voice": "none",
+        "hard_block": "no-organisation",
+        "pictures": "no-picture"
+      },
+      "note": "Both readers checked Cronier p. 4, Pitts on the silk economy and relief, US Embassy telegram 2276 paragraphs 1–2 and the journal abstract of Mouawad’s study.",
+      "second": {
+        "reader": "GPT-6, reader B",
+        "date": "2026-12-31"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "about": "One open provisional chapter. Prior records retain their source dates without a proposed chapter.",
+  "first_sure_year": 1,
+  "first_dated_year": 1,
+  "words": [],
+  "chapters": [
+    {
+      "id": "period/republic",
+      "label": "The republic",
+      "long": "In November 1943 the status of constitutional changes voted by the Lebanese parliament was in dispute. A US diplomat in Beirut described a decree that left one objection in force.",
+      "n": 11,
+      "start": 1943,
+      "end": null,
+      "src": {
+        "start": {
+          "label": "Beirut telegram 329 · Foreign Relations of the United States",
+          "authority": "https://history.state.gov/historicaldocuments/frus1943v04/d1097",
+          "note": "1943, volume IV, document 1097. Beirut dateline, telegram 329 and discussion of decrees 464 and 465."
+        }
+      }
+    }
+  ]
+}

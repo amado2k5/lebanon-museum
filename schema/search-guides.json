@@ -1,0 +1,66 @@
+{
+  "guides": [
+    {
+      "title": "Dating objects from Byblos",
+      "words": [
+        "Byblos dates",
+        "Byblos",
+        "Byblos objects"
+      ],
+      "to": [
+        "story/byblos-dates",
+        "object/met-322523",
+        "object/met-322525",
+        "story/byblos-dates#2",
+        "object/met-322528"
+      ]
+    }
+  ],
+  "first": [
+    {
+      "words": [
+        "Byblos dates",
+        "Byblos",
+        "Byblos objects"
+      ],
+      "to": [
+        "story/byblos-dates"
+      ]
+    }
+  ],
+  "typed": [
+    [
+      "Byblos dates",
+      "/story/byblos-dates/"
+    ],
+    [
+      "Byblos",
+      "/story/byblos-dates/"
+    ],
+    [
+      "Byblos objects",
+      "/story/byblos-dates/"
+    ],
+    [
+      "23.10.4",
+      "/object/met-322523/"
+    ],
+    [
+      "23.10.6",
+      "/object/met-322525/"
+    ],
+    [
+      "23.10.9",
+      "/object/met-322528/"
+    ],
+    [
+      "Khalīl al-Khūrī",
+      "/person/khalil-al-khuri/"
+    ]
+  ],
+  "start": {
+    "people": {
+      "person/khalil-al-khuri": 1858
+    }
+  }
+}
