@@ -1,0 +1,18 @@
+{
+  "about": "Two cities with coordinates linked to their Wikidata entries in the local study. Compare with the full country inventory before ingestion.",
+  "subjects": [
+    [
+      "Q3820",
+      "Beirut",
+      "place/beirut",
+      "The city record cites the coordinates in Q3820, property P625."
+    ],
+    [
+      "Q168954",
+      "Tripoli",
+      "place/tripoli",
+      "The city record cites the coordinates in Q168954, property P625."
+    ]
+  ],
+  "left": []
+}

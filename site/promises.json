@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "families": {
+    "place": "/place/",
+    "event": "/event/",
+    "person": "/person/",
+    "object": "/object/",
+    "group": "/group/",
+    "holder": "/holder/",
+    "monument": "/monument/",
+    "work": "/work/",
+    "source": "/source/",
+    "topic": "/topic/",
+    "state": "/state/",
+    "story": "/story/",
+    "room": "/room/",
+    "guestbook": "/guestbook/",
+    "about": "/about/"
+  },
+  "search": [
+    "/search/index.json",
+    "/search/guides.json"
+  ],
+  "atlas": false,
+  "media": false,
+  "texts": {
+    "index": "/search/text/index.json",
+    "word": "dispatch"
+  },
+  "graph": {
+    "record": "object/met-322523"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kind.event.conquest": "Military takeover",
+  "kind.event.conquest.plural": "Military takeovers",
+  "kind.event.massacre": "Mass killing",
+  "kind.event.massacre.plural": "Mass killings",
+  "kind.event.occupation": "Military control",
+  "kind.event.occupation.plural": "Periods of military control",
+  "kind.event.revolution": "Political upheaval",
+  "kind.event.revolution.plural": "Political upheavals"
+}

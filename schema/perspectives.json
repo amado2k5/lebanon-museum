@@ -1,0 +1,22 @@
+{
+  "about": "The local famine review. The dated core precedes the scholarly account and a contemporary diplomatic report.",
+  "labels": [
+    "Academic debate",
+    "Official position of the United States"
+  ],
+  "frames": {
+    "event/mount-lebanon-famine": {
+      "frame": "mount-lebanon-famine",
+      "kind": "A",
+      "order": "modern",
+      "labels": [
+        "Academic debate",
+        "Official position of the United States"
+      ],
+      "left_to_others": [
+        "deliberate starvation"
+      ],
+      "way_out": "place/beirut"
+    }
+  }
+}

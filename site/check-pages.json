@@ -1,0 +1,27 @@
+{
+  "families": {
+    "about": "/about/volunteer/",
+    "method": "/about/method/",
+    "age": "/guestbook/emirs-of-the-mountain/",
+    "age-index": "/guestbook/",
+    "age-land": "/guestbook/emirs-of-the-mountain/beirut/",
+    "by-name": "/doorplates/object/",
+    "home": "/",
+    "land": "/room/beirut/",
+    "land-index": "/room/",
+    "map": "/map/",
+    "pair": "/corridor/",
+    "record": "/object/met-322523/",
+    "search": "/search/"
+  },
+  "scripted": [
+    {
+      "fills": "search",
+      "page": "/search/#q=Beirut",
+      "empty": "/search/#q=zzzznomatch",
+      "service": "search",
+      "ready": "#find-status[data-ready=\"true\"]",
+      "region": "#find-status"
+    }
+  ]
+}
